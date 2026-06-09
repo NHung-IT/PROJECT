@@ -4,3 +4,16 @@ git config --global user.email""
 git status
 git add tenfile
 git commit -m ""
+git remote add origin https://github.com/NHung-IT/PROJECT.git
+git branch -M main 
+git push -u origin main
+git branch tennhanh //tao. nhanh'
+git branch // check nhanh'
+git checkout tennhanh // chuyen qua nhanh'
+
+type(scope):subject
+
+type: 
+-feat: them tinh nang moi
+-fix: sua loi
+-refactor: tai cau truc lai ma nguon
